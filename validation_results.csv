@@ -1,0 +1,4 @@
+Test,Expected,Observed,Status
+Required Columns,All required columns present,True,PASS
+Churn Values,Only 0 and 1,"[np.int64(0), np.int64(1)]",PASS
+Missing Values,No missing values in required columns,0,PASS
